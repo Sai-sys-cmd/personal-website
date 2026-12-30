@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Srinivas Khandavilli</title>
+<meta name="description" content="Math student @ Waterloo, looking for summer 2027 internships. My work, projects and resume are all here.">
+<meta name="author" content="Sai Srinivas Khandavilli">
+<meta name="theme-color" content="#07080a">
+<link rel="canonical" href="https://saiskh.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saiskh.vercel.app/">
+<meta property="og:title" content="Sai Srinivas Khandavilli">
+<meta property="og:description" content="Math student @ Waterloo, looking for summer 2027 internships. My work, projects and resume are all here.">
+<meta property="og:image" content="https://saiskh.vercel.app/images/preview.png?3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Mandelbulb made of dots, above the name Sai Srinivas Khandavilli">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.png?4" type="image/png">
+<link rel="apple-touch-icon" href="images/touch-icon.png?4">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<script>if (!location.hash) document.documentElement.className = "opening arriving"; // start on the opening, unless the link goes to something</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/background.js">
+<link rel="modulepreload" href="js/shapes.js">
+<link rel="modulepreload" href="js/fluid.js">
+<script type="module" src="js/main.js" onerror="document.documentElement.className = ''"></script>
+<script type="module" src="js/visuals.js"></script>
+<script type="module" src="js/skills.js"></script>
+<script type="module" src="js/search.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sai Srinivas Khandavilli",
+  "url": "https://saiskh.vercel.app/",
+  "image": "https://saiskh.vercel.app/images/preview.png",
+  "jobTitle": "Software Engineering Intern",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Waterloo" },
+  "sameAs": ["https://github.com/Sai-sys-cmd", "https://www.linkedin.com/in/sai-sk/", "https://devpost.com/Sai-sys-cmd"]
+}
+</script>
+</head>
+<body>
+<canvas id="background" aria-hidden="true"></canvas>
+
+<main>
+<header class="top">
+  <h1><a href="./"><span>Sai Srinivas</span> <span>Khandavilli</span></a></h1>
+  <ul class="lead">
+    <li>Math student <span class="at">@ <a class="chip" href="https://uwaterloo.ca/"><img class="logo" src="images/logos/waterloo.webp" width="160" height="160" alt="">Waterloo</a></span></li>
+    <li>Software engineering intern <span class="at">@ <span class="chip"><img class="logo" src="images/logos/rexity.svg" width="160" height="160" alt="">Rexity</span></span></li>
+    <li>Won Best Use of Cohere API <span class="at">@ <a class="chip" href="https://hackthenorth.com/"><img class="logo" src="images/logos/hackthenorth.webp" width="160" height="160" alt="">Hack the North 2025</a></span></li>
+    <li><b>Seeking summer 2027 internships</b></li>
+  </ul>
+  <ul id="links">
+    <li><a class="button" href="resume.pdf">Resume</a></li>
+    <li><a href="https://github.com/Sai-sys-cmd"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/sai-sk/"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg>LinkedIn</a></li>
+    <li><a href="https://devpost.com/Sai-sys-cmd"><svg class="i" aria-hidden="true"><use href="images/icons.svg#devpost"/></svg>Devpost</a></li>
+    <li><a href="mailto:khandavillisaisrinivas@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg>Email</a></li>
+  </ul>
+</header>
+
+<nav class="bar" aria-label="Sections">
+  <div role="tablist"><a role="tab" id="tab-experience" href="#experience" aria-controls="panel-experience" aria-selected="true">Experience</a><a role="tab" id="tab-projects" href="#projects" aria-controls="panel-projects" aria-selected="false">Projects</a><a role="tab" id="tab-skills" href="#skills" aria-controls="panel-skills" aria-selected="false">Skills</a><a role="tab" id="tab-extracurriculars" href="#extracurriculars" aria-controls="panel-extracurriculars" aria-selected="false">Extracurriculars</a><a role="tab" id="tab-education" href="#education" aria-controls="panel-education" aria-selected="false">Education</a><a role="tab" id="tab-resume" href="#resume" aria-controls="panel-resume" aria-selected="false">Resume</a></div>
+  <button type="button" id="find" aria-label="Search" title="Search (press /)" aria-keyshortcuts="/ Control+K"><svg class="i" aria-hidden="true"><use href="images/icons.svg#search"/></svg></button>
+</nav>
+
+<section id="panel-experience" role="tabpanel" aria-labelledby="tab-experience">
+  <h2 class="hide">Experience</h2>
+  <article class="item" data-item="rexity">
+    <p class="when">Nov 2026 – Present</p>
+    <div>
+      <h3>Software Engineering Intern <span class="at">@ <span class="chip"><img class="logo" src="images/logos/rexity.svg" width="160" height="160" alt="">Rexity</span></span></h3>
+      <ul class="points"><li>Run the backend and database for a platform where people practice coding, and get hired, by fixing real bugs</li><li>Built a system that searches 31 open-source projects every night for real bug fixes</li><li>Check every fix with that project’s own tests before using it. So far that’s 72 problems and 38 tasks you build with AI</li><li>Made answers get graded in the browser, so our servers never have to run a stranger’s code</li><li>Kept everyone’s data separate with two layers of checks, and made sure a Stripe payment never gets counted twice</li><li>Shipped 90+ pull requests, all reviewed and checked by 568 automated tests</li></ul>
+      <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li><li>Stripe</li></ul>
+    </div>
+  </article>
+  <article class="item" data-item="obotz">
+    <p class="when">Oct 2025 – Aug 2026</p>
+    <div>
+      <h3>Robotics and Programming Intern <span class="at">@ <a class="chip" href="https://obotz.ca/"><img class="logo" src="images/logos/obotz.webp" width="160" height="160" alt="">OBOTZ</a></span></h3>
+      <ul class="points"><li>Wrote 25 Arduino programs in C and C++, each one running a different sensor, motor or module</li><li>Tested all 25 on real hardware before releasing them</li><li>When something broke, worked out whether it was the code or the wiring</li><li>Got broken robots working again by tracing each fault from the sensors to the motors</li><li>Wrote coding challenges for the robotics course, on algorithms, reading sensors and controlling motors</li></ul>
+      <ul class="tags"><li>C</li><li>C++</li><li>Arduino</li></ul>
+    </div>
+  </article>
+  <article class="item" data-item="digipix">
+    <p class="when">Jul – Aug 2025</p>
+    <div>
+      <h3>AI and Software Development Intern <span class="at">@ <a class="chip" href="https://www.digipix.ca/"><img class="logo" src="images/logos/digipix.webp" width="160" height="160" alt="">DigiPix</a></span></h3>
+      <ul class="points"><li>Set up 5 AI workflows that write content for the team, so nobody has to do it by hand</li><li>Made sure a person approves everything the AI writes before it goes out</li><li>Built scrapers in Python and JavaScript that pull in data from other sites</li><li>Put it all in one SQL database that every workflow shares</li><li>Worked with the engineers to turn bugs that kept coming back into automated tests</li></ul>
+      <ul class="tags"><li>Python</li><li>JavaScript</li><li>SQL</li><li>n8n</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="panel-projects" role="tabpanel" aria-labelledby="tab-projects">
+  <h2 class="hide">Projects</h2>
+  <div class="projects">
+    <article class="project big" data-item="deepsint">
+      <div class="visual"><canvas id="deepsint" role="img" aria-label="Dots scattered around the web gather into one fingerprint"></canvas></div>
+      <div>
+        <header><h3>Deepsint</h3><p class="when">Sep 2025</p></header>
+        <p class="won">Won Best Use of Cohere API <span class="at">@ <a class="chip" href="https://hackthenorth.com/"><img class="logo" src="images/logos/hackthenorth.webp" width="160" height="160" alt="">Hack the North 2025</a></span></p>
+        <p>Type in a username and it looks around the public web, then works out which accounts belong to the same person. Three of us built it in 36 hours.</p>
+        <p class="try hover">Run your mouse through the dots to scatter them.</p>
+        <ul class="tags"><li>Python</li><li>Cohere</li><li>Playwright</li><li>Streamlit</li><li>SQLite</li></ul>
+        <p class="go"><a href="https://devpost.com/software/deepsint"><svg class="i" aria-hidden="true"><use href="images/icons.svg#devpost"/></svg>Devpost</a><a href="https://github.com/Sai-sys-cmd/Deepsint"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project big" data-item="crypto">
+      <div class="visual"><canvas id="orderbook" role="img" aria-label="The live bitcoin order book on Kraken, drawn as a landscape, with the price on Kraken and Coinbase"></canvas></div>
+      <div>
+        <header><h3>Crypto Arbitrage Detector</h3><p class="when">Dec 2026</p></header>
+        <p>The same coin often costs a little more on one exchange than another. This watches Kraken and Coinbase live, finds the gaps big enough to beat the fees, and tests each one with pretend money.</p>
+        <p class="try">The mountains are real bitcoin orders on Kraken.</p>
+        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Python</li><li>LightGBM</li><li>PostgreSQL</li><li>React</li><li>Docker</li></ul>
+        <p class="go"><a href="https://github.com/Sai-sys-cmd/crypto-arbitrage-detector"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project big" data-item="vision">
+      <div class="visual"><canvas id="vision" role="img" aria-label="A travel website turning into its own HTML as a line sweeps over it"></canvas></div>
+      <div>
+        <header><h3>Fine-Tuned Vision Model</h3><p class="when">Jan 2027</p></header>
+        <p>Give it a screenshot of a website and it writes the HTML for it. I’m fine-tuning a small vision model to do this.</p>
+        <p class="try hover">Slide your mouse across the picture to turn the page into code.</p>
+        <ul class="tags"><li>Python</li><li>PyTorch</li><li>Hugging Face</li><li>FastAPI</li><li>Playwright</li><li>MLflow</li><li>Docker</li></ul>
+        <p class="go"><a href="https://github.com/Sai-sys-cmd/fine-tuned-vision-model"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project" data-item="darkos">
+      <button class="visual" type="button" data-run="https://sai-sys-cmd.github.io/Dark-Operating-System/" data-name="DarkOS"><picture class="crt"><source media="(prefers-reduced-motion: reduce)" srcset="images/darkos.png"><img src="images/darkos.webp" width="720" height="400" loading="lazy" alt="Snake being played in DarkOS"></picture><span>Run it here</span></button>
+      <div>
+        <header><h3>DarkOS</h3><p class="when">Mar 2025</p></header>
+        <p>An operating system I wrote from scratch. It runs several programs at once, saves files, and plays Snake.</p>
+        <p class="try">Run it, then type <code>snake</code>.</p>
+        <ul class="tags"><li>C</li><li>x86 assembly</li></ul>
+        <p class="go"><a href="https://sai-sys-cmd.github.io/Dark-Operating-System/">Open</a><a href="https://github.com/Sai-sys-cmd/Dark-Operating-System"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project" data-item="whoami">
+      <button class="visual" type="button" data-run="https://whoami.sai-sys-cmd.workers.dev" data-name="whoami"><canvas id="whoami" role="img" aria-label="A wall of encrypted letters, with a chat readable only through a lens"></canvas><span>Run it here</span></button>
+      <div>
+        <header><h3>whoami</h3><p class="when">Mar 2025</p></header>
+        <p>Private chat rooms with no accounts. Send someone the link, talk, and the whole room deletes itself.</p>
+        <p class="try hover">Move your mouse over the picture to read the hidden chat.</p>
+        <ul class="tags"><li>TypeScript</li><li>React</li><li>Cloudflare Workers</li></ul>
+        <p class="go"><a href="https://whoami.sai-sys-cmd.workers.dev">Open</a><a href="https://github.com/Sai-sys-cmd/whoami"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project" data-item="stockfolio">
+      <button class="visual" type="button" data-run="https://stockfolio-tracker.vercel.app/" data-name="StockFolio"><canvas id="stockfolio" role="img" aria-label="A made-up portfolio racing the S&amp;P 500"></canvas><span>Run it here</span></button>
+      <div>
+        <header><h3>StockFolio</h3><p class="when">Aug 2026</p></header>
+        <p>Trade pretend money at real prices and see if you can beat the S&amp;P 500.</p>
+        <p class="try">Run it, then type <code>buy 5 aapl</code>.</p>
+        <ul class="tags"><li>React</li><li>Flask</li><li>SQLite</li></ul>
+        <p class="go"><a href="https://stockfolio-tracker.vercel.app/">Open</a><a href="https://github.com/Sai-sys-cmd/StockFolio"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+    <article class="project" data-item="ridgeline">
+      <button class="visual" type="button" data-run="https://sai-sys-cmd.github.io/ridgeline/" data-name="Ridgeline"><canvas id="ridgeline" role="img" aria-label="Layers of mountains under a moving sun"></canvas><span>Run it here</span></button>
+      <div>
+        <header><h3>Ridgeline</h3><p class="when">Dec 2024</p></header>
+        <p>This week’s weather, drawn as a mountain range.</p>
+        <p class="try hover">Move your mouse to move the sun.</p>
+        <ul class="tags"><li>JavaScript</li><li>Canvas</li></ul>
+        <p class="go"><a href="https://sai-sys-cmd.github.io/ridgeline/">Open</a><a href="https://github.com/Sai-sys-cmd/ridgeline"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>Code</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="panel-skills" role="tabpanel" aria-labelledby="tab-skills">
+  <h2 class="hide">Skills</h2>
+  <p class="hint">Pick a job or project to see what I used there, or pick a skill to see where I used it.</p>
+  <ul class="places"><li><button type="button" class="place" data-place="rexity" aria-pressed="false"><img class="logo" src="images/logos/rexity.svg" width="160" height="160" alt="">Rexity</button></li><li><button type="button" class="place" data-place="obotz" aria-pressed="false"><img class="logo" src="images/logos/obotz.webp" width="160" height="160" alt="">OBOTZ</button></li><li><button type="button" class="place" data-place="digipix" aria-pressed="false"><img class="logo" src="images/logos/digipix.webp" width="160" height="160" alt="">DigiPix</button></li><li><button type="button" class="place" data-place="deepsint" aria-pressed="false">Deepsint</button></li><li><button type="button" class="place" data-place="crypto" aria-pressed="false">Crypto Arbitrage Detector</button></li><li><button type="button" class="place" data-place="vision" aria-pressed="false">Fine-Tuned Vision Model</button></li><li><button type="button" class="place" data-place="darkos" aria-pressed="false">DarkOS</button></li><li><button type="button" class="place" data-place="whoami" aria-pressed="false">whoami</button></li><li><button type="button" class="place" data-place="stockfolio" aria-pressed="false">StockFolio</button></li><li><button type="button" class="place" data-place="ridgeline" aria-pressed="false">Ridgeline</button></li><li><button type="button" class="place" data-place="ftc" aria-pressed="false"><img class="logo" src="images/logos/first.webp" width="160" height="160" alt="">FTC Robotics</button></li><li><button type="button" class="place" data-place="waterloo" aria-pressed="false"><img class="logo" src="images/logos/waterloo.webp" width="160" height="160" alt="">Waterloo</button></li><li><button type="button" class="place" data-place="resume" aria-pressed="false">Resume</button></li></ul>
+  <h3>Languages</h3>
+  <ul class="caps">
+    <li><button type="button" class="cap" style="--brand:#5a9fd8" data-used="rexity digipix deepsint crypto vision stockfolio" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#python"/></svg><span>Python</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#f89820" data-used="crypto ftc" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#openjdk"/></svg><span>Java</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#f7df1e" data-used="digipix stockfolio ridgeline" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#javascript"/></svg><span>JavaScript</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#3178c6" data-used="whoami" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#typescript"/></svg><span>TypeScript</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#8fa8e8" data-used="obotz darkos waterloo" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#c"/></svg><span>C</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#4a9be0" data-used="obotz" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#cplusplus"/></svg><span>C++</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#e05a62" data-used="waterloo" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#racket"/></svg><span>Racket</span></button></li>
+    <li><button type="button" class="cap" data-used="rexity digipix crypto" aria-pressed="false"><b aria-hidden="true">SQL</b><span>SQL</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#f2673a" data-used="whoami stockfolio ridgeline" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#html5"/></svg><span>HTML/CSS</span></button></li>
+    <li><span class="cap" style="--brand:#4eaa25"><svg class="i" aria-hidden="true"><use href="images/icons.svg#gnubash"/></svg><span>Bash</span></span></li>
+    <li><button type="button" class="cap" style="--brand:#3dbfb5" data-used="resume" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#latex"/></svg><span>LaTeX</span></button></li>
+  </ul>
+  <h3>Frameworks</h3>
+  <ul class="caps">
+    <li><button type="button" class="cap" style="--brand:#009688" data-used="rexity deepsint vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#fastapi"/></svg><span>FastAPI</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#61dafb" data-used="crypto whoami stockfolio" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#react"/></svg><span>React</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#6db33f" data-used="crypto" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#springboot"/></svg><span>Spring Boot</span></button></li>
+    <li><span class="cap" style="--brand:#e9ebf2"><svg class="i" aria-hidden="true"><use href="images/icons.svg#nextdotjs"/></svg><span>Next.js</span></span></li>
+    <li><button type="button" class="cap" style="--brand:#0fb5f0" data-used="rexity" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#pytest"/></svg><span>pytest</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#3cc46a" data-used="crypto" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#junit5"/></svg><span>JUnit</span></button></li>
+    <li><button type="button" class="cap" data-used="rexity deepsint vision" aria-pressed="false"><b aria-hidden="true">Pw</b><span>Playwright</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#06b6d4" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#tailwindcss"/></svg><span>Tailwind CSS</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#7cc04b" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#celery"/></svg><span>Celery</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#ff4b4b" data-used="deepsint" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#streamlit"/></svg><span>Streamlit</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#00878f" data-used="obotz" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#arduino"/></svg><span>Arduino</span></button></li>
+  </ul>
+  <h3>Tools</h3>
+  <ul class="caps">
+    <li><button type="button" class="cap" style="--brand:#f03c2e" data-used="rexity deepsint crypto vision darkos whoami stockfolio ridgeline" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#git"/></svg><span>Git</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#3fa0f5" data-used="rexity crypto vision darkos" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#docker"/></svg><span>Docker</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#6f9be8" data-used="rexity crypto" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#postgresql"/></svg><span>PostgreSQL</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#2088ff" data-used="rexity darkos whoami stockfolio ridgeline" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#githubactions"/></svg><span>GitHub Actions</span></button></li>
+    <li><span class="cap" style="--brand:#fcc624"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linux"/></svg><span>Linux</span></span></li>
+    <li><button type="button" class="cap" style="--brand:#ff5b4f" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#redis"/></svg><span>Redis</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#5fb6e8" data-used="deepsint stockfolio" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#sqlite"/></svg><span>SQLite</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#2aa9f5" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mlflow"/></svg><span>MLflow</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#8f86ff" data-used="rexity" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#stripe"/></svg><span>Stripe</span></button></li>
+    <li><span class="cap" style="--brand:#d97757"><svg class="i" aria-hidden="true"><use href="images/icons.svg#claude"/></svg><span>Claude Code</span></span></li>
+    <li><button type="button" class="cap" style="--brand:#ff91ac" data-used="digipix" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#n8n"/></svg><span>n8n</span></button></li>
+  </ul>
+  <h3>Libraries</h3>
+  <ul class="caps">
+    <li><button type="button" class="cap" style="--brand:#ee4c2c" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#pytorch"/></svg><span>PyTorch</span></button></li>
+    <li><span class="cap" style="--brand:#c27bd6"><svg class="i" aria-hidden="true"><use href="images/icons.svg#pandas"/></svg><span>pandas</span></span></li>
+    <li><button type="button" class="cap" style="--brand:#5aa9e6" data-used="deepsint" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#numpy"/></svg><span>NumPy</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#f7a44a" data-used="deepsint" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#scikitlearn"/></svg><span>scikit-learn</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#ffd21e" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#huggingface"/></svg><span>Hugging Face</span></button></li>
+    <li><button type="button" class="cap" data-used="deepsint" aria-pressed="false"><b aria-hidden="true">Co</b><span>Cohere</span></button></li>
+    <li><button type="button" class="cap" style="--brand:#5c3ee8" data-used="vision" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="images/icons.svg#opencv"/></svg><span>OpenCV</span></button></li>
+    <li><button type="button" class="cap" data-used="crypto" aria-pressed="false"><b aria-hidden="true">LGB</b><span>LightGBM</span></button></li>
+    <li><span class="cap" style="--brand:#e0604a"><svg class="i" aria-hidden="true"><use href="images/icons.svg#sqlalchemy"/></svg><span>SQLAlchemy</span></span></li>
+    <li><button type="button" class="cap" data-used="rexity" aria-pressed="false"><b aria-hidden="true">Py</b><span>Pyodide</span></button></li>
+  </ul>
+  <p id="used" role="status" hidden></p>
+</section>
+
+<section id="panel-extracurriculars" role="tabpanel" aria-labelledby="tab-extracurriculars">
+  <h2 class="hide">Extracurriculars</h2>
+  <article class="item" data-item="hackthenorth">
+    <p class="when">Sep 2025</p>
+    <div>
+      <h3>Best Use of Cohere API <span class="at">@ <a class="chip" href="https://hackthenorth.com/"><img class="logo" src="images/logos/hackthenorth.webp" width="160" height="160" alt="">Hack the North 2025</a></span></h3>
+      <p>Three of us built Deepsint in 36 hours and won.</p>
+    </div>
+  </article>
+  <article class="item" data-item="ftc">
+    <p class="when">Sep 2022 – Jun 2026</p>
+    <div>
+      <h3>Programmer <span class="at">@ <a class="chip" href="https://www.firstinspires.org/programs/ftc/"><img class="logo" src="images/logos/first.webp" width="160" height="160" alt="">FTC Robotics</a></span></h3>
+      <p>I wrote our robot’s Java code all four years of high school, including the part that moves its slides to exact positions.</p>
+    </div>
+  </article>
+  <article class="item" data-item="ydc">
+    <p class="when">Jan – Nov 2025</p>
+    <div>
+      <h3>Math and Computer Science Tutor <span class="at">@ <a class="chip" href="https://ydcuni.com/"><img class="logo" src="images/logos/ydc.webp" width="160" height="160" alt="">Youth Dream Canada</a></span></h3>
+      <p>I tutored students for a nonprofit in Toronto. Some of them were new to Canada.</p>
+    </div>
+  </article>
+  <article class="item" data-item="clubs">
+    <p class="when">High school</p>
+    <div>
+      <h3>Club Executive <span class="at">@ <a class="chip" href="https://www.ddsb.ca/jclarkerichardson"><img class="logo" src="images/logos/jcr.webp" width="160" height="160" alt="">J. Clarke Richardson</a></span></h3>
+      <p>I helped run the math and computer engineering clubs, which had 150 members.</p>
+    </div>
+  </article>
+</section>
+
+<section id="panel-education" role="tabpanel" aria-labelledby="tab-education">
+  <h2 class="hide">Education</h2>
+  <article class="item" data-item="waterloo">
+    <p class="when">Sep 2026 – Apr 2031</p>
+    <div>
+      <h3>Honours Mathematics, Co-op <span class="at">@ <a class="chip" href="https://uwaterloo.ca/"><img class="logo" src="images/logos/waterloo.webp" width="160" height="160" alt="">University of Waterloo</a></span></h3>
+      <p>First year. My courses:</p>
+      <ul class="tags courses"><li><b>CS 135</b> Functional programming in Racket</li><li><b>CS 136</b> Algorithms and data abstraction in C</li><li><b>MATH 135</b> Algebra and proofs</li><li><b>MATH 136</b> Linear algebra</li><li><b>MATH 137</b> Calculus 1</li><li><b>MATH 138</b> Calculus 2</li><li><b>STAT 230</b> Probability</li><li><b>ECON 101</b> Microeconomics</li><li><b>ENGL 119</b> Communication in math and CS</li><li><b>COMMST 100</b> Interpersonal communication</li></ul>
+    </div>
+  </article>
+  <article class="item" data-item="highschool">
+    <p class="when">Sep 2022 – Jun 2026</p>
+    <div>
+      <h3>High school <span class="at">@ <a class="chip" href="https://www.ddsb.ca/jclarkerichardson"><img class="logo" src="images/logos/jcr.webp" width="160" height="160" alt="">J. Clarke Richardson</a></span></h3>
+      <p>Ontario Secondary School Diploma, honours student.</p>
+    </div>
+  </article>
+</section>
+
+<section id="panel-resume" role="tabpanel" aria-labelledby="tab-resume">
+  <h2 class="hide">Resume</h2>
+  <p class="go"><a href="resume.pdf">Open the PDF</a><a href="resume.pdf" download="Sai-Srinivas-Khandavilli-Resume.pdf">Download</a><span class="made">Built with <svg class="i" aria-hidden="true"><use href="images/icons.svg#latex"/></svg>LaTeX</span></p>
+  <a class="paper" href="resume.pdf"><img src="images/resume.webp" width="1500" height="1942" loading="lazy" alt="My resume. Open the PDF to read it as text."></a>
+</section>
+
+<footer>
+  <h2>Contact me</h2>
+  <p>Got an internship, a project or just a question? Email me.</p>
+  <p class="email"><a id="email" href="mailto:khandavillisaisrinivas@gmail.com">khandavillisaisrinivas@gmail.com</a><button type="button" id="copy">Copy</button></p>
+  <p class="go"><a href="https://www.linkedin.com/in/sai-sk/"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg>LinkedIn</a><a href="https://github.com/Sai-sys-cmd"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg>GitHub</a></p>
+</footer>
+</main>
+
+<p id="about"><b>120-cell</b> <span>A shape with 120 sides that only fits in four dimensions. This is the shadow it casts in three.</span></p>
+
+<dialog id="search" aria-label="Search">
+  <input id="search-box" type="text" role="combobox" aria-label="Search" aria-expanded="true" aria-controls="search-results" aria-autocomplete="list" placeholder="Try Python, robotics or bitcoin" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+  <ul id="search-results" role="listbox" aria-label="Results"></ul>
+  <p id="search-none" role="status" hidden></p>
+</dialog>
+
+<dialog id="runner" aria-labelledby="runner-name">
+  <header><b id="runner-name"></b><a id="runner-open" href="#">Open full page</a><button type="button" id="runner-close">Close</button></header>
+  <div id="stage"></div>
+</dialog>
+</body>
+</html>
